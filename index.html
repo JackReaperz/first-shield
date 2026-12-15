@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>First Shield — Takaful &amp; Sales Card Drama</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top persistent header -->
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-shield" aria-hidden="true">🛡️</span>
+        <div>
+          <h1 class="brand-title">FIRST SHIELD</h1>
+          <span class="brand-sub">Agency Story &amp; Rep Engine</span>
+        </div>
+      </div>
+      <div class="top-controls">
+        <button id="btn-practice-toggle" class="pill-btn" type="button" title="Toggle Practice Mode">
+          <span class="dot"></span>
+          <span id="practice-label">Live Mode</span>
+        </button>
+        <button id="btn-sound-toggle" class="icon-btn" type="button" aria-label="Toggle sound" title="Toggle sound">
+          🔊
+        </button>
+      </div>
+    </header>
+
+    <!-- Main dynamic viewport -->
+    <main id="screen-root" class="screen-root"></main>
+
+    <!-- Toast container -->
+    <div id="toast-layer" class="toast-layer" aria-live="polite"></div>
+
+    <!-- Modal container -->
+    <div id="modal-layer" class="modal-layer hidden" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
